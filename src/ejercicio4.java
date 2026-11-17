@@ -1,25 +1,16 @@
-package Tema2;
 
-import java.util.Arrays;
 
 public class ejercicio4 {
 
-    public class ejercicio4matrices {
+    public static void main(String[] args) {
 
-        static void main(String[] args) {
+        int[][] matriz = {{1, 3, 5}, {0, 2, 7}};
 
-            int[][] matriz = {{1, 3, 5}, {0, 2, 7}};
+        for (int j = matriz.length - 1; j >= 0; j--) {
+            for (int i = matriz[j].length - 1; i >= 0; i--) {
 
-            for (int i = 0; i < matriz.length - 1; i++){
-                for (int j = 0; j < matriz[0].length - 1; j++)
-                {
-
-                    System.out.print(matriz[i][j] + " ");
-                }
-
+                System.out.print(matriz[j][i] + " ");
             }
-
         }
     }
-//Shift F6 para cambi
 }

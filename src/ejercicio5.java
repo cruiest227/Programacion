@@ -5,7 +5,7 @@ public class ejercicio5 {
 
         int[][] matriz = {{1, 3, 5}, {0, 2, 7}};
 
-        for (int j = 0; j < matriz.length+1; j++) {
+        for (int j = 0; j < matriz[0].length; j++) {
 
 
             for (int i = 0; i < matriz.length; i++) {

@@ -9,6 +9,8 @@ public class ejercicio1 {
         };
         System.out.println(hayvalornegativo(matriz));
 
+        //Para mostrar por pantalla el resultado que devuelve el método hayvalornegativo(matriz).
+
     }
 
     public static boolean hayvalornegativo(int[][] matriz) {

@@ -1,3 +1,5 @@
+package Matrices;
+
 public class Ejercicio11 {
 
     int[][] matriz1 = {{5, 8, 9, 0},

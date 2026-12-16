@@ -1,3 +1,5 @@
+package Matrices;
+
 public class Ejercicio7 {
     static int[][] matriz1 = {{1, 3}, {2, 3}};
     static int[][] matriz2 = {{1, 3}, {2, 3}};
